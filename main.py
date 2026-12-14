@@ -1,3 +1,9 @@
+"""One Bitcoin call for next Friday, with the single reason behind it.
+
+The number is a point estimate, not a range: lower highs after the
+$50k rejection say sellers still control every bounce.
+"""
+
 import os
 
 ENTRY = "BTC: $46,900 next Friday — every bounce since the $50k rejection has made a lower high, and $47,100 support is being tested, not defended."
